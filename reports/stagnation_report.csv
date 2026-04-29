@@ -1,0 +1,4 @@
+child_code,domain,window_start,window_end,days_without_progress,sessions_count,first_score,last_score,delta,latest_comment,risk_level,risk_reason,possible_regression
+СП02,Listening,2026-03-18,2026-04-15,85,4,7.0,7.0,0.0,"Требуется смена методики для продвижения, плато ст",medium,"stagnation without improvement (delta=0.00, sessions=4)",False
+СП10,Listening,2026-03-23,2026-04-20,105,4,2.0,2.0,0.0,"Без изменений за 3+ месяца, нужен пересмотр подхода",medium,"stagnation without improvement (delta=0.00, sessions=4)",False
+СП21,Verbal_Request,2026-03-28,2026-04-25,105,4,4.0,4.0,0.0,"Без изменений, требуется смена стратегии",medium,"stagnation without improvement (delta=0.00, sessions=4)",False
